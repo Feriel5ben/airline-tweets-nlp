@@ -34,17 +34,16 @@ results/           tables written by the notebooks (committed)
 tests/             pytest tests
 ```
 
-## Who does what
 
-| Notebook | Content | 
-|---|---|---|
+
+| Notebook | Content |
+|---|---|
 | `01_exploration_and_split` | exploration, cleaning, the single shared split |
 | `02_baseline_tfidf` | TF-IDF + Naive Bayes / logistic regression, grid search on the validation set |
-| `03_finetune_bert` | fine-tuned DistilBERT | 
-| `04_prompting_llm` | zero-shot / few-shot LLM | 
-| `05_search_engines` | TF-IDF, embedding, hybrid search | 
-| `06_llm_judge` | LLM-judge evaluation of the 3 engines | 
-
+| `03_finetune_bert` | fine-tuned DistilBERT |
+| `04_prompting_llm` | zero-shot / few-shot LLM |
+| `05_search_engines` | TF-IDF, embedding, hybrid search |
+| `06_llm_judge` | LLM-judge evaluation of the 3 engines |
 
 
 Run order: 01 -> 02 -> 03 and 04 (independent) -> 05 -> 06. Notebooks 03 and 04 compare
