@@ -1,0 +1,15 @@
+# Data is large and public: everyone downloads it themselves (see README)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model checkpoints and caches
+checkpoints/
+*.pt
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store

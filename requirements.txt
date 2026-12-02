@@ -1,0 +1,16 @@
+pandas>=2.2
+numpy
+scipy
+scikit-learn>=1.4
+matplotlib
+pyarrow
+tqdm
+ipywidgets
+jupyter
+pytest
+# notebooks 03, 04, 06 (on Colab torch is already installed)
+torch
+transformers>=4.40
+accelerate
+# notebook 05 and 06 (embeddings)
+sentence-transformers
