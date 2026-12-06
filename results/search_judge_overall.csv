@@ -1,0 +1,4 @@
+engine,precision@5,mrr,ndcg@5
+embedding,0.7,0.8,0.684
+hybrid,0.62,0.79,0.623
+tfidf,0.5,0.721,0.516
