@@ -2,3 +2,8 @@ model,split,accuracy,macro_f1,weighted_f1,params
 tfidf_logreg,val,0.5808440018966334,0.5028252428224123,0.6006543637004996,"{'ngram': '1-2', 'stop_words': 'none', 'param': 'C=0.5, class_weight=balanced'}"
 tfidf_naive_bayes,val,0.5822664770033191,0.3670408538739857,0.5431056392225758,"{'ngram': '1-2', 'stop_words': 'english', 'param': 'alpha=0.1'}"
 tfidf_logreg,test,0.5713608345187292,0.49976060265420336,0.5923565689349604,"{'ngram': '1-2', 'stop_words': 'none', 'param': 'C=0.5, class_weight=balanced'}"
+distilbert,val,0.6960644855381698,0.528171549373847,0.6810045542593274,"{'model': 'distilbert-base-uncased', 'learning_rate': 5e-05, 'epochs': 2, 'max_length': 64, 'batch_size': 32}"
+distilbert,test,0.6946420104314841,0.5233075123497783,0.6792199763022784,"{'model': 'distilbert-base-uncased', 'learning_rate': 5e-05, 'epochs': 2, 'max_length': 64, 'batch_size': 32}"
+llm_zero_shot,val_sample,0.4583333333333333,0.2746574499833267,0.48731046511342535,"{'model': 'Qwen/Qwen2.5-1.5B-Instruct', 'n': 120}"
+llm_few_shot,val_sample,0.3,0.1212121212121212,0.3277777777777777,"{'model': 'Qwen/Qwen2.5-1.5B-Instruct', 'n': 120}"
+llm_zero_shot,test_sample,0.465,0.2967968252140337,0.4835630146156868,"{'model': 'Qwen/Qwen2.5-1.5B-Instruct', 'n': 200}"
