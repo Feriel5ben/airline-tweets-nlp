@@ -75,6 +75,4 @@ Everything runs on an ordinary laptop, **no GPU and no Colab needed**. Rough dur
 | 04 prompting (320 tweets, two prompts) | 15 to 30 minutes |
 | 06 LLM judge (a few hundred short prompts) | 5 to 15 minutes |
 
-Notebooks 04 and 06 run a small open LLM **on your own computer**: no API key and no account. The model
-(`Qwen/Qwen2.5-1.5B-Instruct`, set in `src/llm.py`, about 3 GB) is downloaded once from Hugging Face the first time.
-If you have a GPU (or use Colab with a free T4) it is much faster, and you can raise `N_VAL` and `N_TEST` in notebook 04.
+
